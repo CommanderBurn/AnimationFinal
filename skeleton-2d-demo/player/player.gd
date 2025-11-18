@@ -10,7 +10,28 @@ const States = {
 	FALL = "fall",
 }
 
+
 var skeleton_node: Skeleton2D
+class Skeleton:
+	var skel = []
+	var Hip;
+	var Chest;
+	var Head;
+	var Chin;
+	var RightArm;
+	var RightForeArm;
+	var RightHand;
+	var LeftArm;
+	var LeftForeArm;
+	var LeftHand;
+	var LeftLeg;
+	var LeftLowerLeg;
+	var LeftFoot;
+	var RightLeg;
+	var RightLowerLeg;
+	var RightFoot;
+
+
 
 
 
